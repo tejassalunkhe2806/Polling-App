@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Env files (never push real keys)
+client/.env
+server/.env
+.env
+
+# Build output (Replit will build this itself)
+client/build/
+
+# SQLite database (Replit will create a fresh one)
+server/database.sqlite
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

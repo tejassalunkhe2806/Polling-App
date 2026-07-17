@@ -1,0 +1,12 @@
+run = "npm run build && npm start"
+entrypoint = "server/server.js"
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+run = ["sh", "-c", "npm run build && npm start"]
+
+[[ports]]
+localPort = 5001
+externalPort = 80
