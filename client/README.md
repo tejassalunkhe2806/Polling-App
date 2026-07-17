@@ -1,70 +1,34 @@
-# Getting Started with Create React App
+# 🎨 Opinio Polls — React Frontend Client
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This directory contains the React frontend application for **Opinio Polls**. It provides a fully responsive, modern glassmorphic interface built using Tailwind CSS.
 
-## Available Scripts
+## 🚀 Technologies Used
+*   **React:** Declarative components and hooks for UI rendering.
+*   **Tailwind CSS:** Modern utility classes for glassmorphic styling, dark modes, and animations.
+*   **Socket.io-client:** Real-time bi-directional connection to the backend server.
+*   **Firebase Auth Client SDK:** Safe, client-side Google Single Sign-on handlers.
+*   **Lucide React:** Lightweight and clean SVG iconography.
 
-In the project directory, you can run:
+## 📁 Key Components & Files
+*   `src/App.js`: Core routing, authentication state listener, and wrappers for Firebase triggers.
+*   `src/CreatePoll.js`: Poll configuration form. Features integrations with the Google Gemini AI backend to generate prompts.
+*   `src/PollRoom.js`: Interactive voting screen. Displays live results with SVG-based animations, list of active voters (via presence sockets), and controls.
+*   `src/MyPolls.js`: User dashboard display showing previously created polls, and statistics (active state, expirations).
+*   `src/firebase.js`: Firebase SDK safety wrapper that automatically handles missing/invalid credential scenarios to prevent page crashes.
 
-### `npm start`
+## 🛠️ Scripts
+To build and run the frontend client independently:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+# Install dependencies
+npm install
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# Start development server on port 3001
+npm start
 
-### `npm test`
+# Run unit tests
+npm test
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Build optimized production bundle to build/
+npm run build
+```
