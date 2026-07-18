@@ -4,6 +4,26 @@ Opinio Polls is a full-stack, real-time polling application designed with a slee
 
 ---
 
+## 📸 Screen Preview & UI Flow
+
+### 1. User Dashboard
+Manage your active and expired polls, view total stats, and navigate to live rooms in a centralized workspace.
+![User Dashboard](screenshots/creator_dashboard.png)
+
+### 2. Poll Creation (with Google Gemini AI)
+Create a poll with custom configurations (passcode lock, expiration timers, multiple choice), or click **"Ask AI to write this"** to have Gemini generate your title and options in seconds.
+![Poll Creation](screenshots/create_poll.png)
+
+### 3. Live Poll Room & Real-time Charts
+A dynamic room showing vote distributions via animated progress bars and donut charts. Scan the auto-generated QR code or copy the link to share instantly.
+![Live Poll Room](screenshots/poll_room_results.png)
+
+### 4. Active Presence & Live Audit Feed
+View currently active voters inside the room with random anonymous avatars, along with a live feed of votes as they are cast.
+![Active Presence](screenshots/poll_room_presence.png)
+
+---
+
 ## 🌟 Key Features
 
 *   **⚡ Real-Time Voting:** Powered by **Socket.io**—watch votes, percentages, and charts update in real-time as users cast votes.
@@ -37,6 +57,7 @@ Opinio Polls is a full-stack, real-time polling application designed with a slee
 
 ```text
 polling-app/
+├── screenshots/         # UI Screen preview assets
 ├── client/              # React frontend application
 │   ├── public/          # Static assets & index.html
 │   └── src/             # Component source code
@@ -138,4 +159,4 @@ npm start
 ---
 
 ## 📄 License
-This project is open-source and available under the ISC License.
+This project is open-source and available under the MIT License.
