@@ -35,7 +35,7 @@ const clientBuild = path.join(__dirname, '..', 'client', 'build');
 app.use(express.static(clientBuild));
 
 // All non-API routes return the React app
-app.get('(.*)', (req, res) => {
+app.get('*all', (req, res) => {
   res.sendFile(path.join(clientBuild, 'index.html'));
 });
 
